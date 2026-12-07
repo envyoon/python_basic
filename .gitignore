@@ -1,0 +1,28 @@
+# 가상 환경 (PC마다 새로 만듭니다)
+.venv/
+venv/
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# 비밀 값
+.env
+.env.*
+
+# 실습 중 생기는 파일
+*.log
+memo.txt
+새파일.txt
+test.txt
+
+# 내려받은 모델·색인
+fastembed_cache/
+chroma/
+
+# macOS / 에디터
+.DS_Store
+.idea/
+.vscode/
