@@ -2,8 +2,9 @@
 
 a = {'A': 90, 'B': 80, 'C': 70}
 
-a.pop('B')
+value = a.pop('B')
 
 print(a)
+print(value)
 
 # 파이썬에서는 딕셔너리, 자바스크립트에서는 객체(Object)라 부름
