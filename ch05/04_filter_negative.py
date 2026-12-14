@@ -10,3 +10,6 @@
 
 
 # 여기부터 작성
+ary = [1, -2, 3, -5, 8, -3]
+test = filter(lambda x: x > 0, ary)
+print(list(test))

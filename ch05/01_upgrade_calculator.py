@@ -19,3 +19,11 @@ class Calculator:
 
 
 # 여기부터 작성
+class UpgradeCalculator(Calculator):
+    def minus(self, val):
+        self.value -= val
+
+cal = UpgradeCalculator()
+cal.add(10)
+cal.minus(7)
+print(cal.value)

@@ -9,3 +9,6 @@
 
 
 # 여기부터 작성
+ary = [1, 2, 3, 4]
+test = map(lambda x: x * 3,list(ary))
+print(list(test))

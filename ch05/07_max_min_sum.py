@@ -6,3 +6,7 @@
 
 
 # 여기부터 작성
+ary = [-8, 2, 7, 5, -3, 5, 0, 1]
+
+print(min(ary))
+print(max(ary))

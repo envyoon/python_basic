@@ -8,3 +8,5 @@
 
 
 # 여기부터 작성
+test = int('0xea',16)
+print(test)
