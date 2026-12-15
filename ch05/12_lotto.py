@@ -12,3 +12,7 @@
 
 
 # 여기부터 작성
+import random, math
+
+s = random.sample(range(1, 46), 6)
+print(sorted(s))

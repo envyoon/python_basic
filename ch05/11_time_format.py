@@ -9,3 +9,8 @@
 
 
 # 여기부터 작성
+from datetime import date, datetime
+
+now = datetime.now() 
+s = now.strftime("%Y/%m/%d %H:%M:%S")
+print(s)

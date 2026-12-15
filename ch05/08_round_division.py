@@ -8,3 +8,5 @@
 
 
 # 여기부터 작성
+value = round(17/3, 4)
+print(value)

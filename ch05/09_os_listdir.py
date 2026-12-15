@@ -8,3 +8,7 @@
 
 
 # 여기부터 작성
+import os
+value = os.listdir('.')
+
+print(value)

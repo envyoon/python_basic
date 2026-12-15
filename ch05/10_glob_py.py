@@ -9,3 +9,6 @@
 
 
 # 여기부터 작성
+import glob
+
+print(sorted(glob.glob("*.py")))
