@@ -11,3 +11,26 @@
 
 
 # 여기부터 작성
+import sys
+
+src = sys.argv[1]  # 원본 파일 (tab_sample.txt)
+dst = sys.argv[2]  # 저장할 파일 (test.txt)
+
+# 1. 읽기
+with open(src, "r", encoding="utf-8") as f:
+    tab_content = f.read()
+
+print("--- 바꾸기 전 (repr) ---")
+print(repr(tab_content))
+
+# 2. 바꾸기 (탭 "\t" -> 공백 4개 " " * 4)
+space_content = tab_content.replace("\t", " " * 4)
+
+print("--- 바꾼 후 (repr) ---")
+print(repr(space_content))
+
+# 3. 쓰기
+with open(dst, "w", encoding="utf-8") as f:
+    f.write(space_content)
+
+print(f"{dst} 저장 완료!")

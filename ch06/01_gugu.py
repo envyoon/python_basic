@@ -12,3 +12,10 @@
 
 
 # 여기부터 작성
+def gugu(value):
+    ary = []
+    for i in range(1,10):
+        ary.append(value * i)
+    return ary
+
+print(list(gugu(2)))

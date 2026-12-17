@@ -11,3 +11,11 @@
 
 
 # 여기부터 작성
+limit = int(input())
+
+if limit <= 1000:
+    total = sum(number for number in range(limit) if number % 3 == 0 or number % 5 == 0)
+    print(total)
+else:
+    print("1000 초과")
+

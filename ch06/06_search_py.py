@@ -15,3 +15,30 @@
 
 
 # 여기부터 작성
+import os
+
+def search_py(dirname):
+    try:
+        filenames = os.listdir(dirname)
+    except PermissionError:
+        return
+
+    for filename in filenames:
+        full_filename = os.path.join(dirname, filename)
+
+        if os.path.isdir(full_filename):
+            # .venv 등 가상환경이나 숨김 폴더 건너뛰기
+            if filename == ".venv":
+                continue
+            # 폴더를 만나면 자기 자신을 다시 호출 (재귀)
+            search_py(full_filename)
+        else:
+            # 확장자만 분리해서 .py 인지 확인
+            ext = os.path.splitext(full_filename)[1]
+            if ext == ".py":
+                print(full_filename)
+
+
+if __name__ == "__main__":
+    # 현재 실행한 폴더(".")부터 탐색 시작
+    search_py(".")

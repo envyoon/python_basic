@@ -18,3 +18,6 @@ if (a+b) % 2 == 0:
 else:
     print("합:",a+b)
     print("홀수")
+
+#print("합:", a + b)
+#print("짝수" if (a + b) % 2 == 0 else "홀수")
