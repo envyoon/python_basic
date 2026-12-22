@@ -11,3 +11,6 @@ it = iter(nums)
 print(next(it))
 print(list(it))
 print(list(it), list(nums))
+# 예상 1 : 10
+# 예상 2 : [20, 30]
+# 예상 3 : [] [10, 20, 30]

@@ -8,3 +8,6 @@ print(sum(a), sum(a))
 
 b = (x for x in range(4))
 print(sum(b), sum(b))
+
+#예상 1 : 6 6 
+#예상 2 : 6 0  

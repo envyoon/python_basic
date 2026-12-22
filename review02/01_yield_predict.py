@@ -16,3 +16,4 @@ c = countdown()
 print(next(c))
 print(next(c))
 print(next(c))
+#준비 3 2 발사 하고 에러 ㅋ 
