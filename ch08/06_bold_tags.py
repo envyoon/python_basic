@@ -10,3 +10,4 @@
 import re
 
 html = '<b>굵게</b> 보통 <b>또 굵게</b>'
+print(re.findall(r'<b>(.*?)</b>', html))
