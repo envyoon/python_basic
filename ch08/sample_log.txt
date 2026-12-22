@@ -1,0 +1,7 @@
+2026-12-22 09:00:01 [INFO] Server started
+2026-12-22 09:14:07 [ERROR] DB connection timeout
+2026-12-22 09:30:12 [INFO] Retry ok, no error
+2026-12-22 10:02:55 [ERROR] NullPointerException at UserService
+2026-12-22 11:11:11 [WARN] Slow query 3.2s
+2026-12-22 12:00:00 [INFO] errorCount=0
+2026-12-22 13:40:01 [ERROR] File not found: config.xml
