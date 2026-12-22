@@ -20,4 +20,7 @@ print("시작")
 print(next(g))
 print(next(g))
 
+
+
 # 더 해보기: 맨 아래에 print(next(g)) 를 한 줄 더 붙이면 무슨 일이 일어날까요? 예상하고 확인.
+# 예상은 시작 A 1 B 2 아닌감 .. 

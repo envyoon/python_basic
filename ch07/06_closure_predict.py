@@ -17,3 +17,7 @@ print(c1(), c1(), c1())
 
 c2 = counter()
 print(c2(), c1())
+
+# 예상 1 : 1 2 3 \n 1 4
+# 예상 2 : UnboundLocalError 에러
+# 예상 3 : 따로씀 

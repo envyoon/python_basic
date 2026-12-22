@@ -7,3 +7,17 @@
 
 
 # 여기부터 작성
+
+def even_gen():
+    n = 0
+    while True:
+        # n 을 하나 내보내고 여기서 멈추기 (return 아님)
+        yield n
+        # n 을 다음 짝수로 바꾸기
+        n += 2
+
+
+g = even_gen()
+for x in range(5):
+    # g 에서 다음 값 하나 꺼내서 출력하기
+    print(next(g))

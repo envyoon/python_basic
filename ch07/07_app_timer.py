@@ -12,10 +12,25 @@
 import time
 
 # 여기부터 작성
+from functools import wraps
+import time
+
+def timer(func):
+    @wraps(func)
+    def wrapper(*args, **kwargs):
+        #전처리
+        start = time.time()
+        result = func(*args, **kwargs)
+        #후처리
+        end = time.time()
+        print(f"[{func.__name__}] {end - start:.2f}초")
+        return result
+    return wrapper
 
 
 
 # 확인 (timer 를 만든 뒤 @timer 를 붙이세요)
+@timer
 def slow_add(a, b):
     time.sleep(0.5)
     return a + b

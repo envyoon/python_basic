@@ -10,6 +10,6 @@
 
 
 # 여기부터 작성
-print(len("파이썬"))
-print(len("파이썬".encode("utf-8")))
-print(len("abc".encode("utf-8")))
+print(len("파이썬")) # 3
+print(len("파이썬".encode("utf-8"))) # 9
+print(len("abc".encode("utf-8"))) # 3

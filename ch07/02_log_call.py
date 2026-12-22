@@ -17,9 +17,23 @@
 
 
 # 확인 (데코레이터를 만든 뒤 아래 두 함수 위에 @log_call 을 붙이세요)
+from functools import wraps
+
+def log_call(func):
+    @wraps(func)  
+    def wrapper(*args, **kwargs):
+        print(f"[호출] {func.__name__}")  # 1. 호출 로그 출력
+        result = func(*args, **kwargs)     # 2. 원래 함수 실행 및 반환값 저장
+        return result                      # 3. 반환값 그대로 돌려주기
+    return wrapper  # 4. 감싼 함수 자체를 반환 
+
+
+# 확인
+@log_call
 def hello(name):
     return f"hello {name}"
 
+@log_call
 def add(a, b):
     return a + b
 
