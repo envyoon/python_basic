@@ -12,13 +12,22 @@
 
 
 # 여기부터 작성
+from functools import wraps
 
-
+def log_call(func):
+    @wraps(func)  
+    def wrapper(*args, **kwargs):
+        print(f"[호출] {func.__name__}")  
+        result = func(*args, **kwargs)    
+        return result                     
+    return wrapper
 
 # 확인 (위에서 만든 뒤 @log_call 을 붙이세요)
+@log_call
 def greet(name):
     return f"안녕 {name}"
 
+@log_call
 def mul(a, b):
     return a * b
 
